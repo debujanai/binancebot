@@ -9,7 +9,7 @@ import telebot
 from threading import Thread
 
 # ============ CONFIGURATION ============
-BOT_TOKEN = ""  # Replace with your bot token
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "")  # Get token from environment variable
 MIN_CHANGE = 0.5  # Minimum 0.5%
 MAX_CHANGE = 1.0  # Maximum 1.0%
 MAX_WORKERS = 50
